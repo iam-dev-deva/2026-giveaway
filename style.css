@@ -1,0 +1,75 @@
+*{box-sizing:border-box}
+:root{--green:#104638;--red:#bf321c;--pad:max(7vw,(100vw - 1260px)/2);font:16px 'DM Sans Variable',sans-serif;color:var(--green);background:#fdeec8}
+header,nav,button,.brand,.actions,b,strong,.timer,.digits,.timer h2,summary{display:flex;align-items:center}
+header{padding:0 var(--pad);height:84px;justify-content:space-between;border-bottom:1px solid #d6ad5c66;background:#fff6df;position:relative;z-index:2}
+a{color:inherit;text-decoration:none}
+.brand,h1,h2,h3,.digits{font-family:Fraunces,serif;font-weight:700}
+.brand{font-size:31px;gap:9px;letter-spacing:-1px}
+.brand svg,nav a:first-child,a:hover,em,article svg,summary svg{color:var(--red)}
+nav{gap:42px;font-weight:650}
+button{cursor:pointer;justify-content:center;background:var(--red);color:white;border:none;border-radius:40px;font:700 16px 'DM Sans Variable';gap:12px;padding:14px 24px;transition:.2s}
+button:hover{background:#9d2615;transform:translateY(-2px)}
+button:disabled{opacity:.65;cursor:default}
+.icon,.icon:hover{background:transparent;color:var(--green);padding:6px}
+.mobile{display:none}
+.hero{display:flex;position:relative;padding:0 var(--pad);align-items:center;min-height:min(49vw,720px);overflow:hidden;background:linear-gradient(95deg,#fff6dd,transparent 64%)}
+.copy{position:relative;z-index:1;padding:46px 0;width:50%}
+strong{gap:9px;color:#904516;letter-spacing:2px;font-size:13px}
+h1{font-size:clamp(64px,6.95vw,103px);letter-spacing:-.055em;line-height:.97;margin:22px 0}
+span{color:#d58a13;font-size:.85em}
+em{font-style:normal}
+p{line-height:1.6;color:#475146}
+.copy p{max-width:445px;width:90%;font-size:clamp(17px,1.4vw,21px)}
+.actions{gap:25px;margin-top:30px}
+.actions button{padding:18px 30px;font-size:19px;box-shadow:0 7px 16px #9c381829}
+b{gap:6px;font-size:15px}
+img{position:absolute;width:min(49vw,710px);right:max(3vw,(100vw - 1380px)/2);mask-image:linear-gradient(90deg,transparent,black 2%,black 98%,transparent),linear-gradient(transparent,black 2%,black 96%,transparent);mask-composite:intersect}
+.timer{justify-content:center;gap:6vw;background:radial-gradient(circle at left,transparent 55px,#ffcc7226 56px,transparent 58px),#0d4436;color:white;padding:32px 0;border-block:4px double #e8b65b}
+h2{font-size:42px;margin:0 0 36px}
+.timer h2{font-size:clamp(22px,2.1vw,34px);gap:14px;margin:0}
+.timer svg{color:#ffd47d;width:32px;height:32px}
+.digits{font-size:42px;color:#ffda88;text-align:center;line-height:1}
+.digits div{width:112px;position:relative}
+.digits div+div:before{content:':';position:absolute;left:-4px;font-size:28px;top:6px}
+small{display:block;font:600 12px 'DM Sans Variable';color:white;text-transform:uppercase;letter-spacing:2px;margin-top:8px}
+#steps,#faq{text-align:center;padding:72px var(--pad);background:#fff8e7}
+article{display:flex;gap:6%}
+article div{flex:1}
+h3{font-size:23px;margin-bottom:0}
+#faq{background:#fff0cd;padding-inline:max(6vw,(100vw - 760px)/2)}
+details{text-align:left;border-bottom:1px solid #10463836;padding:19px 0}
+summary{justify-content:space-between;font-weight:700;cursor:pointer}
+details[open] svg{transform:rotate(45deg)}
+@media(max-width:980px){
+:root{--pad:5vw}
+nav{gap:22px}
+.actions{gap:12px}
+.actions button{padding:15px 20px;font-size:16px}
+img{right:1vw}
+}
+@media(max-width:760px){
+header{height:68px;gap:10px}
+.brand{font-size:23px;gap:4px;margin-right:auto}
+.brand svg{width:25px}
+header button{padding:11px 15px;font-size:14px;gap:5px}
+.mobile,nav.open{display:flex}
+nav{display:none;position:absolute;top:100%;left:0;width:100%;padding:22px;background:#fff6df;justify-content:center;box-shadow:0 12px 18px #59381712}
+.hero,.timer,article{flex-direction:column}
+.hero{background:linear-gradient(#fff6dd,transparent 62%)}
+.copy{width:100%;text-align:center;padding:36px 0 0}
+strong,.actions{justify-content:center}
+strong{font-size:11px}
+h1{font-size:min(14vw,78px);margin:15px 0}
+.copy p{font-size:16px;width:100%;margin:auto;max-width:370px}
+.actions{margin-top:20px}
+b{font-size:13px}
+img{position:static;width:min(96vw,470px);margin:10px 0}
+.timer{gap:20px;padding:24px 0}
+.digits{font-size:32px}
+.digits div{width:22vw}
+small{font-size:10px;letter-spacing:1px}
+article{gap:24px}
+#steps,#faq{padding-block:45px}
+h2{font-size:32px}
+}
+@media(max-width:370px){header button:first-of-type svg{display:none}.actions button{padding:13px;gap:5px}}
