@@ -56,7 +56,7 @@ function Timer({ remaining }) {
     </section>
   );
 }
-const destination = new URL("https://tneseva2026.onrender.com/login");
+const destination = new URL("https://tneseva.up.railway.app/login");
 
 function Registration({ closed }) {
   const dialog = React.useRef(null);
